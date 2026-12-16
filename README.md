@@ -8,9 +8,39 @@
 
 Sou Erika Mendes, desenvolvedora de software com atuação em **backend e full stack**. Trabalho com APIs, integrações e aplicações em nuvem, principalmente com Python, Django, FastAPI e React. Nos meus projetos de **IA aplicada**, exploro como agentes usam ferramentas e como gerar respostas com fontes para revisão humana.
 
-Sou formada em **Tecnologia em Jogos Digitais**, curso pós-graduação em **Engenharia de Software com IA Aplicada** e já ensinei programação para crianças e adolescentes. Aqui, compartilho exemplos para você rodar, caminhos para ler o código e as decisões por trás dos projetos.
+Sou formada em **Tecnologia em Jogos Digitais**, concluí a pós-graduação em **Engenharia de Software com IA Aplicada** e já ensinei programação para crianças e adolescentes. Aqui, compartilho exemplos para você rodar, caminhos para ler o código e as decisões por trás dos projetos.
 
-## Por onde começar
+## Projetos em destaque
+
+### 🛡️ [Mendes Shield — open source de segurança](https://github.com/ErikaMendes89/mendes-shield)
+
+Projeto de pesquisa e engenharia de cibersegurança mantido pela **Mendes Tech**, com código aberto sob licença **AGPL-3.0-only**. Exploro detecção explicável de anomalias comportamentais em aplicações HTTP e APIs, com atenção à privacidade e à revisão humana.
+
+**Implementado:** API FastAPI com endpoints de saúde e prontidão, documentação OpenAPI, ambiente Docker e verificações de CI (integração contínua). Detecção de anomalias, ingestão de telemetria e integração com WAF estão no roadmap; o projeto está na fase de fundação.
+
+[Explorar o código](https://github.com/ErikaMendes89/mendes-shield) · [Arquitetura](https://github.com/ErikaMendes89/mendes-shield/tree/main/docs/architecture) · [Roadmap](https://github.com/ErikaMendes89/mendes-shield/blob/main/docs/roadmap.md)
+
+### 💬 [Customer Support Resolution Agent — suporte com RAG](https://github.com/ErikaMendes89/customer-support-resolution-agent-)
+
+Aplicação de portfólio para acompanhar casos de suporte e gerar rascunhos de resolução com **RAG (geração aumentada por recuperação)**. A busca recupera trechos de documentos e apresenta fontes para o atendente aprovar, editar ou rejeitar a proposta.
+
+**Implementado:** casos e histórico, ingestão de documentos, busca vetorial, rascunhos com fontes, revisão humana e isolamento por organização. Inclui avaliação sintética na CI e demonstração interativa com dados fictícios; a publicação da demonstração está pendente de configuração.
+
+**Stack:** Java · Spring Boot · Angular · PostgreSQL/pgvector · Ollama.
+
+[Explorar o código](https://github.com/ErikaMendes89/customer-support-resolution-agent-) · [Primeiro caso guiado](https://github.com/ErikaMendes89/customer-support-resolution-agent-/blob/main/docs/first-case.md) · [Avaliação](https://github.com/ErikaMendes89/customer-support-resolution-agent-/blob/main/docs/evaluation.md)
+
+### 🔗 [LangGraph Agent Lab — agentes com LangChain e LangGraph](https://github.com/ErikaMendes89/langgraph-agent-lab)
+
+Laboratório educacional para construir um agente de investigação de incidentes com **LangChain**, **LangGraph** e modelos locais via **Ollama**. Uso LangChain na integração com o modelo e nas mensagens e ferramentas; LangGraph organiza o fluxo com estado e as decisões do agente.
+
+**Implementado:** tool calling (chamada de ferramentas), roteamento condicional, validações e limites de execução, RAG local com PostgreSQL/pgvector, checkpoints (pontos de retomada) e aprovação humana. Os experimentos usam logs fictícios e testes com respostas controladas.
+
+**Stack:** Python · LangChain · LangGraph · Ollama · PostgreSQL/pgvector · pytest.
+
+[Explorar o código](https://github.com/ErikaMendes89/langgraph-agent-lab) · [Experimentos guiados](https://github.com/ErikaMendes89/langgraph-agent-lab/blob/main/docs/first-experiments.md) · [RAG local](https://github.com/ErikaMendes89/langgraph-agent-lab/blob/main/docs/rag.md)
+
+## Outros projetos e caminhos de leitura
 
 **Sua primeira API?** Abra [o arquivo `API/index.js` da Mensagem do Dia](https://github.com/ErikaMendes89/projeto-mensagem-do-dia-api/blob/main/API/index.js) e siga a rota `GET /` até a resposta JSON. Para testar localmente, rode `npm install` e `node index.js` **dentro de `API/`**, depois abra `http://localhost:8080/`. Um exercício: descubra em que momento a data é calculada e o que acontece se o servidor continuar ligado no dia seguinte.
 
@@ -24,7 +54,7 @@ Sou formada em **Tecnologia em Jogos Digitais**, curso pós-graduação em **Eng
 
 ## Formação e estudos
 
-- Curso pós-graduação em Engenharia de Software com IA Aplicada.
+- Pós-graduação concluída em Engenharia de Software com IA Aplicada.
 - Graduação em Tecnologia em Jogos Digitais.
 - Temas que estudo nos projetos: arquitetura de software, sistemas distribuídos, avaliação de agentes, testes e observabilidade.
 
@@ -58,6 +88,9 @@ Sou formada em **Tecnologia em Jogos Digitais**, curso pós-graduação em **Eng
 ![GitHub](https://img.shields.io/badge/GitHub-0d0221?style=for-the-badge\&logo=github\&logoColor=bf5fff)
 
 **Generative AI**
+
+![LangChain](https://img.shields.io/badge/LangChain-0d0221?style=for-the-badge&logo=langchain&logoColor=39ff14)
+![LangGraph](https://img.shields.io/badge/LangGraph-0d0221?style=for-the-badge&logo=langgraph&logoColor=39ff14)
 
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-0d0221?style=for-the-badge\&logo=anthropic\&logoColor=39ff14)
 ![RAG](https://img.shields.io/badge/RAG-0d0221?style=for-the-badge\&logo=databricks\&logoColor=39ff14)
